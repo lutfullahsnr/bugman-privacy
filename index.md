@@ -2,7 +2,7 @@
 
 **Last Updated / Son Güncelleme:** December 7, 2026
 
-Lütfullah Şener built the **BugMan** app as an Ad-Supported game. This SERVICE is provided by Lütfullah Şener at no cost and is intended for use as is.
+Lütfullah Şener & Çağla Çevik built the **BugMan** app as an Ad-Supported game. This SERVICE is provided by Lütfullah Şener & Çağla Çevik at no cost and is intended for use as is.
 
 ## 1. Information Collection and Use / Veri Toplama ve Kullanım
 BugMan does not directly collect, store, or share personally identifiable information (such as your name, address, or phone number). However, the app uses third-party services that may collect information used to identify you for advertising and analytics purposes.
@@ -24,4 +24,4 @@ We value your trust in using our game. While no method of electronic storage or 
 We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes.
 
 ## 6. Contact Us / İletişim
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: **[E-POSTA ADRESİN]**
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: *cagla.lutfullah@gmail.com*
